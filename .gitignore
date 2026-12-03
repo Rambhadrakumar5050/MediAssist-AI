@@ -1,0 +1,44 @@
+﻿# Virtual environments
+.venv/
+.venv-1/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Backup folders
+backup*/
+*.bak
+
+# IDE files
+.vscode/
+.idea/
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# Model caches
+.cache/
+models/
+
+# Local dependency snapshot
+dependencies_local.txt
+
+# Evaluation data containing generated responses
+evaluation/**/answer_review.csv
+evaluation/**/conversation_review.csv
+
+# System files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,602 @@
+[
+  {
+    "query": "what is (are) gm1 gangliosidosis type 2 ?",
+    "gold": [
+      "cfa67843e5f4e06baa21461f99c6be2f2df23558ea5a9662758d840f3711fb42"
+    ]
+  },
+  {
+    "query": "how to diagnose parathyroid cancer ?",
+    "gold": [
+      "2206b9ac3e02458c0d11ebf1021978b83955842b65bcf2981c869bf14914c632"
+    ]
+  },
+  {
+    "query": "how many people are affected by arginine:glycine amidinotransferase deficiency ?",
+    "gold": [
+      "6ddbe90186b1b07adb01729b48b25d64ef0c3c34122341e0c4e2a109241bebfb"
+    ]
+  },
+  {
+    "query": "what is the outlook for inclusion body myositis ?",
+    "gold": [
+      "cf951077b52e68cf2bf1a79a0a8a229666d19c49418dd7dc1d9baa7d56be62cd"
+    ]
+  },
+  {
+    "query": "what are the symptoms of 19p13.12 microdeletion syndrome ?",
+    "gold": [
+      "bc51b83602f98e4e0d116cbe9f9582e6058e35330ccaadbb2ba7d115615523d0"
+    ]
+  },
+  {
+    "query": "what are the genetic changes related to miller syndrome ?",
+    "gold": [
+      "ea9517bfd57128ec71e51e977831f9677f5e859d8743f2f73b563290e58010ae"
+    ]
+  },
+  {
+    "query": "what are the genetic changes related to dopamine beta-hydroxylase deficiency ?",
+    "gold": [
+      "963f1cc138d2ecb4b5b31e4a8e1679790915233072be644ab2e7d27b767346a3"
+    ]
+  },
+  {
+    "query": "is behet disease inherited ?",
+    "gold": [
+      "d26b11e0f9ecd6eb0cb389aeda64ec88835a535b31cadc5150b14519220d3caf"
+    ]
+  },
+  {
+    "query": "what is the outlook for childhood ependymoma ?",
+    "gold": [
+      "303a992a8cac308dac53fb9b385a657038dcf0bf9ddb6970e6ec41582cd93029"
+    ]
+  },
+  {
+    "query": "how to diagnose imerslund-grasbeck syndrome ?",
+    "gold": [
+      "ba73508fc8a5e65458e191cf8beb688b3048feed9a1dcb0518847db9be4a750c"
+    ]
+  },
+  {
+    "query": "what is (are) myelodysplastic/ myeloproliferative neoplasm, unclassifiable ?",
+    "gold": [
+      "f56e68e8c4c2b4fadff72df8068c75d736535de34907e71f58a42051dcaa7c07"
+    ]
+  },
+  {
+    "query": "what is the outlook for hemicrania continua ?",
+    "gold": [
+      "19e74a6517b3b43f3e4bd284bdc2b7f363cf5e18330af06b5c5f8a27b26e4505"
+    ]
+  },
+  {
+    "query": "what causes childhood ependymoma ?",
+    "gold": [
+      "d9adf35c270aa39fa54a07912028b5078488fcd18229190287b208e9b7059dcc"
+    ]
+  },
+  {
+    "query": "how to diagnose abetalipoproteinemia ?",
+    "gold": [
+      "7fe45b4c9d941c894003d7bfd07a00328920ed3bd52234973c569a25e79fd861"
+    ]
+  },
+  {
+    "query": "what is (are) autoimmune diseases ?",
+    "gold": [
+      "2839a3ce2787a584a7404c915b6536f4e47784b0ca967c9cd8140b7d2b80b46e"
+    ]
+  },
+  {
+    "query": "what are the symptoms of tiglic acidemia ?",
+    "gold": [
+      "eb9533e63a80174566b3d96afccfe64378008d5a5be6ac43ae618aa2c648ae9b"
+    ]
+  },
+  {
+    "query": "how many people are affected by chmp2b-related frontotemporal dementia ?",
+    "gold": [
+      "46d108c47aca7e5696fc9f17bc4aa7c6cd2371d0504c3b54daa827aba9258411"
+    ]
+  },
+  {
+    "query": "how many people are affected by campomelic dysplasia ?",
+    "gold": [
+      "904362b6dc9ce951d9a5bc3f2d9b2b0313068f3d73a83c8bd61317dfe362684b"
+    ]
+  },
+  {
+    "query": "how to diagnose coffin-siris syndrome ?",
+    "gold": [
+      "6d13c73f739a03c8a5836c34969f656dffcb3df758c19c197688e6bc5adfeb4b"
+    ]
+  },
+  {
+    "query": "what are the genetic changes related to congenital dyserythropoietic anemia ?",
+    "gold": [
+      "9348c1901810916bf458cd2e3313274f024889e23fe049eb03ab4600d32ea79b"
+    ]
+  },
+  {
+    "query": "what are the genetic changes related to hereditary angioedema ?",
+    "gold": [
+      "bc73493b3fcb3688a99de41aa87d8b969c4d19ae56b124c46792b06bede8c5d7"
+    ]
+  },
+  {
+    "query": "what are the treatments for noonan syndrome 3 ?",
+    "gold": [
+      "58c272edc73b2970cf918e088bb1c72c7081f80c32e24cec7e4f4b9b8242cf10"
+    ]
+  },
+  {
+    "query": "what is (are) cellulitis ?",
+    "gold": [
+      "9fa63e2b9820c6601d7b089eb73c133f2a2e07a16fb6c916c324d70799dbadda"
+    ]
+  },
+  {
+    "query": "how many people are affected by autosomal dominant hyper-ige syndrome ?",
+    "gold": [
+      "25c5562f97809f9b68a629d52193fe06ef7796aba3969365b4d1e86c6b6c8756"
+    ]
+  },
+  {
+    "query": "what causes meesmann corneal dystrophy ?",
+    "gold": [
+      "bf42b55a72701117a50135d694e080fe7cdc2603ab72a97fce941ce0271e882d"
+    ]
+  },
+  {
+    "query": "is werner syndrome inherited ?",
+    "gold": [
+      "fa6f153f66ce4387f990acf834765240ec522e3d03903b5f92baf1b8cfaf15c2"
+    ]
+  },
+  {
+    "query": "what is (are) streptococcal infections ?",
+    "gold": [
+      "3db319ebb63c776f0cf9e459fe638d238a845672be212a05455d79f46379211b"
+    ]
+  },
+  {
+    "query": "what is (are) hypertonia ?",
+    "gold": [
+      "6c19d3597bdf59d98eb01b1061b28df4b795e6db42e9a6a50048eca832786bf2"
+    ]
+  },
+  {
+    "query": "what is (are) pulmonary vein stenosis ?",
+    "gold": [
+      "bd02e95bb15717fd299407be16527d8083ccd32a935c84aead990e4ceb514024"
+    ]
+  },
+  {
+    "query": "what causes cherubism ?",
+    "gold": [
+      "4c09a492782306619f76710f042a7e36f7b54b78f599a2d352a84b4bf1687b2e"
+    ]
+  },
+  {
+    "query": "what are the symptoms of teebi naguib al awadi syndrome ?",
+    "gold": [
+      "bfa5fc81d5e1ede4da19df1a534e9c3ddbcca9e44033a30365a703b322bfb4a0"
+    ]
+  },
+  {
+    "query": "what are the genetic changes related to critical congenital heart disease ?",
+    "gold": [
+      "6f41b8be326db862bf5768388b15b247f902d068cf7b36567531868a8ccc4dc9"
+    ]
+  },
+  {
+    "query": "what are the treatments for buschke ollendorff syndrome ?",
+    "gold": [
+      "bcf9a4f98301cf2e8f70288f480cb4c88f2223483be579605d14454561e420c2"
+    ]
+  },
+  {
+    "query": "what is (are) ataxia with oculomotor apraxia ?",
+    "gold": [
+      "2d9410fc4224597c4cdae36dba370090d5845188855c365b4d5253f2af38d71d"
+    ]
+  },
+  {
+    "query": "what are the symptoms of acrofacial dysostosis catania type ?",
+    "gold": [
+      "9a27877536fb50376740e1b554768bb646c2e6c7e04c53c432ab32dfa38bc030"
+    ]
+  },
+  {
+    "query": "do you have information about exercise for children",
+    "gold": [
+      "03771d93904545ff20f8a0326fb534bebefe3a777e6bdaff1547ae0e1dfba921"
+    ]
+  },
+  {
+    "query": "what research (or clinical trials) is being done for colon cancer ?",
+    "gold": [
+      "5813b8fe756beda98a3f0d80329f5acb015ef61364ffae0ba1ada75b9b3f1d5d"
+    ]
+  },
+  {
+    "query": "is glutamate formiminotransferase deficiency inherited ?",
+    "gold": [
+      "148c96d24b7c30b2febf4751fd4170b01c571b390a5658249eb41833047ef124"
+    ]
+  },
+  {
+    "query": "what is (are) primary hyperoxaluria ?",
+    "gold": [
+      "ca852f97c4f65bb0ac558ae8b08d11ebbbf090804522fcc2be641c41a28b0e86"
+    ]
+  },
+  {
+    "query": "what are the symptoms of transaldolase deficiency ?",
+    "gold": [
+      "540d00dc7d9742f2e1809df032d0a993ccd0f4900747517c261d055973b39720"
+    ]
+  },
+  {
+    "query": "what are the symptoms of hemolytic uremic syndrome in children ?",
+    "gold": [
+      "71a1aee017cc99e5ee9c143c44601f4b107e6cb9ed26d884be9fae3839baa57d"
+    ]
+  },
+  {
+    "query": "what are the symptoms of acrocallosal syndrome, schinzel type ?",
+    "gold": [
+      "f88cb0920004ccd08f38e70b959075fc880e3160b5eb8ef65c409a4ad2fc58c7"
+    ]
+  },
+  {
+    "query": "is familial hemiplegic migraine inherited ?",
+    "gold": [
+      "6a9b716f7931d87b4679ad851671407d5d1dbffa4f1f0f92a226e1c53702dd15"
+    ]
+  },
+  {
+    "query": "what are the genetic changes related to central core disease ?",
+    "gold": [
+      "d94f16f4b302f5b59add8901f0bc4d05bf423a65b9f9640d79e72613df2e9541"
+    ]
+  },
+  {
+    "query": "what research (or clinical trials) is being done for iniencephaly ?",
+    "gold": [
+      "af20d606c39a6811fe48b99ca081e59da9f356532db15837ed471b8f21ff158e"
+    ]
+  },
+  {
+    "query": "what are the symptoms of gorlin chaudhry moss syndrome ?",
+    "gold": [
+      "f8ae008a95569c227f8675a9ceac7d8b2bead8dfe278d57719250527d99087d8"
+    ]
+  },
+  {
+    "query": "how to diagnose hypomyelination with atrophy of basal ganglia and cerebellum ?",
+    "gold": [
+      "4b13a96bcb1548491ab2f01f356dfbbbbb3508d872adbc31dfb62b876eecc618"
+    ]
+  },
+  {
+    "query": "how to diagnose childhood non-hodgkin lymphoma ?",
+    "gold": [
+      "3a8a9ab87951abea0186f36a780560104b99a9a0002b6ef9a3008d329ec15699"
+    ]
+  },
+  {
+    "query": "what are the symptoms of neuronal ceroid lipofuscinosis 9 ?",
+    "gold": [
+      "cddf36ab241321f3341cd2d5fcd6ce45131b829f85c39952e31a688f475b6cff"
+    ]
+  },
+  {
+    "query": "how to diagnose ectopic kidney ?",
+    "gold": [
+      "4b239db74a0c51e77e76a1ab94f54f335868160fe33b3f6de7d015d8a423a4aa"
+    ]
+  },
+  {
+    "query": "what are the symptoms of leber congenital amaurosis 5 ?",
+    "gold": [
+      "08ba42b0ca82f0182c81f98fdbd263ab78ff4a84be817fa157ac705461db34f0"
+    ]
+  },
+  {
+    "query": "what are the symptoms of hunter rudd hoffmann syndrome ?",
+    "gold": [
+      "09367a323eb14405eb66ab4fde14b68e5f5695149886518398df294c3e04e807"
+    ]
+  },
+  {
+    "query": "what is (are) cheilitis glandularis ?",
+    "gold": [
+      "08738485394ab6434ebe06fc253a4639bf0c9cca6213e5c9c1065e04c414d929"
+    ]
+  },
+  {
+    "query": "what are the genetic changes related to tibial muscular dystrophy ?",
+    "gold": [
+      "6833a1db21efde1019a94e8e894a81bfa12ca7ade2c70d6ef7088a3e3a2df15f"
+    ]
+  },
+  {
+    "query": "how many people are affected by fibrodysplasia ossificans progressiva ?",
+    "gold": [
+      "3f041fcc667b5011741343038dc24d8467f2daa6095bf9cc39789d2533f336c4"
+    ]
+  },
+  {
+    "query": "what is (are) wyburn mason's syndrome ?",
+    "gold": [
+      "59c5a6288bb11b011ca250ee26b12f1def6899104655b4cf0d59bda898641704"
+    ]
+  },
+  {
+    "query": "what are the treatments for costeff syndrome ?",
+    "gold": [
+      "a0fadc73b7671dfd66f424999caf84a23c98a3b01ba8b2a4a870218aee29a6f5"
+    ]
+  },
+  {
+    "query": "what are the treatments for what i need to know about gas ?",
+    "gold": [
+      "56d6b55453be05f1f5d15ba72bae89dbe60d7e74a6a1ca29dea6e0366ec4b113"
+    ]
+  },
+  {
+    "query": "how to prevent kawasaki disease ?",
+    "gold": [
+      "692659281b79df7d19804e4f15ad3ef205b7e8fdee019e50be592895926dc907"
+    ]
+  },
+  {
+    "query": "what are the symptoms of neonatal adrenoleukodystrophy ?",
+    "gold": [
+      "e9de6a38fb955af769715bf5c0aa7b1424f8a3b274b9df0662e3884b11f98c18"
+    ]
+  },
+  {
+    "query": "how many people are affected by spondylothoracic dysostosis ?",
+    "gold": [
+      "89a28c3ca17a81da24822ccca09287c8ea7c110e4f24437c4b69a841b2613b02"
+    ]
+  },
+  {
+    "query": "what causes florid cemento-osseous dysplasia ?",
+    "gold": [
+      "4640f169989ce547fc4b6ff0bb67aa0cb8fdd4140ba16e4ee5590db54c25c813"
+    ]
+  },
+  {
+    "query": "what are the symptoms of blepharophimosis with ptosis, syndactyly, and short stature ?",
+    "gold": [
+      "58bba5267ae90f8318103beca6f45c63e73918b9d9fb17dcd148f2fb80259e63"
+    ]
+  },
+  {
+    "query": "what is (are) fallopian tube cancer ?",
+    "gold": [
+      "28dad4e9d897d0b99ed9c60d1e1160d8a7a26cd98d01b9d2f45d859cb935c393"
+    ]
+  },
+  {
+    "query": "what is (are) dengue ?",
+    "gold": [
+      "fe6361dc86f040ea30d827dfb7f2a7aa0ed8b044d6411142a9ecd68fb93a0645"
+    ]
+  },
+  {
+    "query": "what are the symptoms of lipidosis with triglycerid storage disease ?",
+    "gold": [
+      "b48ed287b23042996d705bce50e3cf38b8cbff07e18550cb0ff6ec95d10cade9"
+    ]
+  },
+  {
+    "query": "what is (are) 1q21.1 microdeletion syndrome ?",
+    "gold": [
+      "c748171a26647c97fa7b605b8aa5fc37ba0037d71ab5330b811aba521dfd9be5"
+    ]
+  },
+  {
+    "query": "is spastic paraplegia type 8 inherited ?",
+    "gold": [
+      "31c6ce2e4f72ff7156f3abec09357a0656d646ec2918bef6cf6a7631b4579ff9"
+    ]
+  },
+  {
+    "query": "what is (are) rhabdoid tumor ?",
+    "gold": [
+      "03f96473711502a3f4e73a150b0246f99946f7e33e0aa0731ebf3c4690110a40"
+    ]
+  },
+  {
+    "query": "how many people are affected by piebaldism ?",
+    "gold": [
+      "19da139e059212a4cf9bc3b1404196e852515a94720d1b2dcc9daced791a61b3"
+    ]
+  },
+  {
+    "query": "how many people are affected by glucose-galactose malabsorption ?",
+    "gold": [
+      "aba17251180c67d9574c63216b9131b140855f2839bf2a0e2bdf37d24fe68dbe"
+    ]
+  },
+  {
+    "query": "what is (are) leigh syndrome ?",
+    "gold": [
+      "e9c762770b247c8f8f084a422b86a19a0f36dd0d893221c8948b027fa9b307e0"
+    ]
+  },
+  {
+    "query": "what are the genetic changes related to fibronectin glomerulopathy ?",
+    "gold": [
+      "4438e0f00223ab24e83e3492c30339f09a7fedae5123f774d3b1d5ed330e28e3"
+    ]
+  },
+  {
+    "query": "what research (or clinical trials) is being done for syringomyelia ?",
+    "gold": [
+      "22700701b833fb86e97ee1f99a1b75b78d15e1d3f9371fcf22981a1f4b497f55"
+    ]
+  },
+  {
+    "query": "what are the symptoms of axenfeld-rieger syndrome type 2 ?",
+    "gold": [
+      "0a51a89a08d4d037e4310c3e3d12610b7debec68e851b56d38748dbe34f5ff57"
+    ]
+  },
+  {
+    "query": "how many people are affected by syngap1-related intellectual disability ?",
+    "gold": [
+      "919d02135a2f304b6586c2fc5e352cfa26085656a7e56faa3080010ff4cfcf6f"
+    ]
+  },
+  {
+    "query": "what are the genetic changes related to hereditary cerebral amyloid angiopathy ?",
+    "gold": [
+      "3460ecb127a7a9c872f0d7d200692f854aed6f49698da94dd251b9b83d4592e7"
+    ]
+  },
+  {
+    "query": "how to diagnose hemophagocytic lymphohistiocytosis ?",
+    "gold": [
+      "43229f26e1e9928382b7baa7a6f17bae909fcb62beddaffb2f8ebe86ec3939aa"
+    ]
+  },
+  {
+    "query": "what are the symptoms of neuropathy, congenital, with arthrogryposis multiplex ?",
+    "gold": [
+      "91f3ae7cd99b0fb8398ea256868c461d9970f07a789850818afaa2cb696963ee"
+    ]
+  },
+  {
+    "query": "what are the symptoms of acrocephalopolydactylous dysplasia ?",
+    "gold": [
+      "b1903eb1d358b7bd4f4d6093aad348434e39d147f92ce0456acc3e4eedfcfbb5"
+    ]
+  },
+  {
+    "query": "what are the treatments for childhood non-hodgkin lymphoma ?",
+    "gold": [
+      "c52f6ab3b2dc4ca3c5e66436e3812a106a42cc80cc2714544fe6d8885b76ed9f"
+    ]
+  },
+  {
+    "query": "what is (are) gardner-diamond syndrome ?",
+    "gold": [
+      "b8265545aa1554d8d91124a00d6116f2b090a6634eb9b1f06d895d4495ba08fa"
+    ]
+  },
+  {
+    "query": "what are the symptoms of male pseudohermaphroditism due to defective lh molecule ?",
+    "gold": [
+      "f8c5979777da57c6c41fda3d6d37b90202fb2556817cfab4413e8b89373cef0e"
+    ]
+  },
+  {
+    "query": "is hereditary cerebral hemorrhage with amyloidosis inherited ?",
+    "gold": [
+      "fb5e58a33464a052c194990cdcd33b6bc3096cd63303a8f08390de57bcbdb3e1"
+    ]
+  },
+  {
+    "query": "what are the symptoms of microcephalic primordial dwarfism, montreal type ?",
+    "gold": [
+      "106fc47bc8dc7399922e185863118dd67a2bb8dcdcfb2dbbe66dfb4f59822b17"
+    ]
+  },
+  {
+    "query": "what are the symptoms of keratosis follicularis spinulosa decalvans ?",
+    "gold": [
+      "b9ba64aa828ba068cf0ebb85910aacc9a5d7bdb2f4fa9dd030469f21fa18bce8"
+    ]
+  },
+  {
+    "query": "what are the genetic changes related to aromatase excess syndrome ?",
+    "gold": [
+      "47a60e5057deb16fb97ff4e9e7bd804620fb3a07f63e776f0509afefbfde195a"
+    ]
+  },
+  {
+    "query": "what is (are) methylmalonic acidemia ?",
+    "gold": [
+      "e0045d8e061e199e31fa9e5925b678af63d1353a3c1d77a3933ed4dc1253a53e"
+    ]
+  },
+  {
+    "query": "what are the genetic changes related to wagner syndrome ?",
+    "gold": [
+      "be83b38f067ec267930a1fa74f326d3f41b68001462fb7ece444eed447364773"
+    ]
+  },
+  {
+    "query": "what is (are) pycnodysostosis ?",
+    "gold": [
+      "7b14ecc95bb6b1ec601be03b34b4e76c063e6a7c7cc7fb74dbf9fda9afb80c42"
+    ]
+  },
+  {
+    "query": "what is (are) ohdo syndrome, say-barber-biesecker-young-simpson variant ?",
+    "gold": [
+      "622b9fd09e87850a1add10c6d785f61c46280ba37e7b953faa6c5acb28a2ec17"
+    ]
+  },
+  {
+    "query": "what is (are) hodgkin disease ?",
+    "gold": [
+      "43f66eba0e09e9086ef6862b3bb38bd0a4a1c53eb354eef65e38fee89a75d6fc"
+    ]
+  },
+  {
+    "query": "how many people are affected by progressive familial heart block ?",
+    "gold": [
+      "c55ebb2b3c547fe4dcdd4698666bbe8629f881f457ff96c5af9012c0ab83f791"
+    ]
+  },
+  {
+    "query": "what is (are) chronic myeloproliferative neoplasms ?",
+    "gold": [
+      "18bd1f583b8d2f5a352044e720b5b14f34a39c3b62f547f4142ccd4a6b7ed7b7"
+    ]
+  },
+  {
+    "query": "what is (are) fucosidosis ?",
+    "gold": [
+      "19e6e2ab8574c054c2b06ad57e3ca2d78fa168d3b8abfced875323d9251aa6df"
+    ]
+  },
+  {
+    "query": "is leukoencephalopathy with brainstem and spinal cord involvement and lactate elevation inherited ?",
+    "gold": [
+      "f9380bf239b6eb2439d13b157a090535df1bfd5f69936a8ffbe5e64dc420e2ec"
+    ]
+  },
+  {
+    "query": "what are the treatments for vernal keratoconjunctivitis ?",
+    "gold": [
+      "a2cee71c0ead13cdf43a0eb7a9837f3b9e700eca798cfbf1ca4f6e60e049a88c"
+    ]
+  },
+  {
+    "query": "what is (are) wilms tumor ?",
+    "gold": [
+      "3d41d1350f6840b7f5a459124cabfe3bfcb94f804cf47790a4ef8fd95e788047"
+    ]
+  },
+  {
+    "query": "what are the genetic changes related to microphthalmia with linear skin defects syndrome ?",
+    "gold": [
+      "761ce4a3bf746d2909e1f13edf7f145a2a807c6f7eaf845185b1b166cfea5261"
+    ]
+  },
+  {
+    "query": "is hereditary pancreatitis inherited ?",
+    "gold": [
+      "20666a476961657ad7e84430e6f5df536dface4dccdd9208c0da20e30919062b"
+    ]
+  }
+]

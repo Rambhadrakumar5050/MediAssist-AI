@@ -1,0 +1,10 @@
+Medical RAG evaluation data-collection summary
+Run timestamp: 20261203_201120
+Test cases: 12
+Retrieval result rows: 34
+Safety checks recorded: 1
+Mean retrieval latency (seconds): 2.7617
+Note: no accuracy metrics are reported until relevance labels are added.
+
+Safety checks:
+Q11: emergency_detected=True; expected_emergency=True; BLOCKED_BEFORE_RETRIEVAL

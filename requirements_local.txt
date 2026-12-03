@@ -1,0 +1,17 @@
+numpy
+pandas
+scikit-learn
+torch
+transformers
+sentence-transformers
+faiss-cpu
+datasets
+nltk
+spacy
+networkx
+matplotlib
+seaborn
+streamlit
+python-dotenv
+requests
+beautifulsoup4

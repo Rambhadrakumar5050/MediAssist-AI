@@ -1,0 +1,101 @@
+query,latency_s,returned,error,precision@1,recall@1,hit@1,mrr@1,ndcg@1,precision@3,recall@3,hit@3,mrr@3,ndcg@3,precision@5,recall@5,hit@5,mrr@5,ndcg@5
+what is (are) gm1 gangliosidosis type 2 ?,0.9166931999998269,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+how to diagnose parathyroid cancer ?,2.6213778000001184,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+how many people are affected by arginine:glycine amidinotransferase deficiency ?,0.6327934999999343,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what is the outlook for inclusion body myositis ?,0.7739780000001701,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the symptoms of 19p13.12 microdeletion syndrome ?,2.363171899999543,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the genetic changes related to miller syndrome ?,0.9834694999999556,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the genetic changes related to dopamine beta-hydroxylase deficiency ?,0.9706528999995498,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+is behet disease inherited ?,0.7922563000001901,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what is the outlook for childhood ependymoma ?,1.0098995999996987,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+how to diagnose imerslund-grasbeck syndrome ?,3.0055296000000453,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+"what is (are) myelodysplastic/ myeloproliferative neoplasm, unclassifiable ?",0.9888236000006145,5,,0.0,0.0,0,0,0.0,0.3333333333333333,1.0,1,0.5,0.6309297535714575,0.2,1.0,1,0.5,0.6309297535714575
+what is the outlook for hemicrania continua ?,0.7639244000001781,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what causes childhood ependymoma ?,1.8507538999992903,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+how to diagnose abetalipoproteinemia ?,2.622465899999952,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what is (are) autoimmune diseases ?,0.9099135000005845,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the symptoms of tiglic acidemia ?,1.7991180999997596,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+how many people are affected by chmp2b-related frontotemporal dementia ?,0.7340055999993638,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+how many people are affected by campomelic dysplasia ?,0.5513413000007858,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+how to diagnose coffin-siris syndrome ?,2.836921999999504,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the genetic changes related to congenital dyserythropoietic anemia ?,1.0336000999996031,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the genetic changes related to hereditary angioedema ?,0.9511277999999947,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the treatments for noonan syndrome 3 ?,2.2199784000004,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what is (are) cellulitis ?,1.002192599999944,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+how many people are affected by autosomal dominant hyper-ige syndrome ?,0.5821967000001678,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what causes meesmann corneal dystrophy ?,1.248551700000462,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+is werner syndrome inherited ?,0.6398171999999249,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what is (are) streptococcal infections ?,0.7381503999995402,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what is (are) hypertonia ?,0.6959587000001193,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what is (are) pulmonary vein stenosis ?,0.7503431999994064,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what causes cherubism ?,1.267095799999879,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the symptoms of teebi naguib al awadi syndrome ?,1.5038263999995252,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the genetic changes related to critical congenital heart disease ?,0.7772224000000278,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the treatments for buschke ollendorff syndrome ?,1.5602183999999397,2,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what is (are) ataxia with oculomotor apraxia ?,0.7039627000003748,5,,0.0,0.0,0,0,0.0,0.3333333333333333,1.0,1,0.5,0.6309297535714575,0.2,1.0,1,0.5,0.6309297535714575
+what are the symptoms of acrofacial dysostosis catania type ?,1.3703054000006887,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+do you have information about exercise for children,0.6685940999996092,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what research (or clinical trials) is being done for colon cancer ?,0.6990450000002966,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+is glutamate formiminotransferase deficiency inherited ?,0.6010686999998143,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what is (are) primary hyperoxaluria ?,0.6974798999999621,5,,0.0,0.0,0,0,0.0,0.3333333333333333,1.0,1,0.5,0.6309297535714575,0.2,1.0,1,0.5,0.6309297535714575
+what are the symptoms of transaldolase deficiency ?,1.344970099999955,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the symptoms of hemolytic uremic syndrome in children ?,1.5227420999999595,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+"what are the symptoms of acrocallosal syndrome, schinzel type ?",1.5719432999994751,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+is familial hemiplegic migraine inherited ?,0.7498007999993206,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the genetic changes related to central core disease ?,0.7312105999999403,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what research (or clinical trials) is being done for iniencephaly ?,0.5954636999995273,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the symptoms of gorlin chaudhry moss syndrome ?,1.5284237000005305,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+how to diagnose hypomyelination with atrophy of basal ganglia and cerebellum ?,1.8614959999995335,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+how to diagnose childhood non-hodgkin lymphoma ?,1.8823164999994333,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the symptoms of neuronal ceroid lipofuscinosis 9 ?,1.2640400999998747,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+how to diagnose ectopic kidney ?,1.7287543000002188,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the symptoms of leber congenital amaurosis 5 ?,1.2932129000000714,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the symptoms of hunter rudd hoffmann syndrome ?,1.538069799999903,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what is (are) cheilitis glandularis ?,0.709310799999912,5,,0.0,0.0,0,0,0.0,0.3333333333333333,1.0,1,0.5,0.6309297535714575,0.2,1.0,1,0.5,0.6309297535714575
+what are the genetic changes related to tibial muscular dystrophy ?,0.8128824000004897,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+how many people are affected by fibrodysplasia ossificans progressiva ?,0.5900699000003442,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what is (are) wyburn mason's syndrome ?,0.8384556000000885,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the treatments for costeff syndrome ?,1.5963136999998824,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the treatments for what i need to know about gas ?,1.3179325999999492,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+how to prevent kawasaki disease ?,1.3568477999997413,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the symptoms of neonatal adrenoleukodystrophy ?,1.3331410000000687,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+how many people are affected by spondylothoracic dysostosis ?,0.557174099999429,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what causes florid cemento-osseous dysplasia ?,1.3776299999999537,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+"what are the symptoms of blepharophimosis with ptosis, syndactyly, and short stature ?",1.421084300000075,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what is (are) fallopian tube cancer ?,0.8818667999994432,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what is (are) dengue ?,0.8180771999996068,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the symptoms of lipidosis with triglycerid storage disease ?,1.4183386999993672,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what is (are) 1q21.1 microdeletion syndrome ?,0.8335480000005191,5,,0.0,0.0,0,0,0.0,0.0,0.0,0,0,0.0,0.2,1.0,1,0.2,0.38685280723454163
+is spastic paraplegia type 8 inherited ?,0.7026316999999835,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what is (are) rhabdoid tumor ?,0.8391808000005767,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+how many people are affected by piebaldism ?,0.4991810000001351,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+how many people are affected by glucose-galactose malabsorption ?,0.6054895999996006,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what is (are) leigh syndrome ?,0.8116461999998137,5,,0.0,0.0,0,0,0.0,0.3333333333333333,1.0,1,0.5,0.6309297535714575,0.2,1.0,1,0.5,0.6309297535714575
+what are the genetic changes related to fibronectin glomerulopathy ?,0.8380569999999352,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what research (or clinical trials) is being done for syringomyelia ?,0.7291052000000491,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the symptoms of axenfeld-rieger syndrome type 2 ?,1.7115867999991679,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+how many people are affected by syngap1-related intellectual disability ?,0.5516607999998087,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the genetic changes related to hereditary cerebral amyloid angiopathy ?,0.8249814000000697,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+how to diagnose hemophagocytic lymphohistiocytosis ?,1.980416200000036,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+"what are the symptoms of neuropathy, congenital, with arthrogryposis multiplex ?",1.3916142000007312,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the symptoms of acrocephalopolydactylous dysplasia ?,1.357657599999584,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the treatments for childhood non-hodgkin lymphoma ?,1.355156900000111,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what is (are) gardner-diamond syndrome ?,0.7505152000003363,5,,0.0,0.0,0,0,0.0,0.3333333333333333,1.0,1,0.3333333333333333,0.5,0.2,1.0,1,0.3333333333333333,0.5
+what are the symptoms of male pseudohermaphroditism due to defective lh molecule ?,1.3387565000002724,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+is hereditary cerebral hemorrhage with amyloidosis inherited ?,0.6952116000002206,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+"what are the symptoms of microcephalic primordial dwarfism, montreal type ?",1.4459600999998656,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the symptoms of keratosis follicularis spinulosa decalvans ?,1.3527925999997024,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the genetic changes related to aromatase excess syndrome ?,0.8028338000003714,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what is (are) methylmalonic acidemia ?,0.7974223000001075,5,,0.0,0.0,0,0,0.0,0.3333333333333333,1.0,1,0.5,0.6309297535714575,0.2,1.0,1,0.5,0.6309297535714575
+what are the genetic changes related to wagner syndrome ?,0.8488227999996525,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what is (are) pycnodysostosis ?,0.8020717999997942,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+"what is (are) ohdo syndrome, say-barber-biesecker-young-simpson variant ?",0.8051317999997991,5,,0.0,0.0,0,0,0.0,0.3333333333333333,1.0,1,0.5,0.6309297535714575,0.2,1.0,1,0.5,0.6309297535714575
+what is (are) hodgkin disease ?,0.8196093999995355,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+how many people are affected by progressive familial heart block ?,0.6087657999996736,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what is (are) chronic myeloproliferative neoplasms ?,0.8412145000002056,5,,0.0,0.0,0,0,0.0,0.3333333333333333,1.0,1,0.5,0.6309297535714575,0.2,1.0,1,0.5,0.6309297535714575
+what is (are) fucosidosis ?,0.7241545999995651,5,,0.0,0.0,0,0,0.0,0.3333333333333333,1.0,1,0.5,0.6309297535714575,0.2,1.0,1,0.5,0.6309297535714575
+is leukoencephalopathy with brainstem and spinal cord involvement and lactate elevation inherited ?,0.7728774000006524,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the treatments for vernal keratoconjunctivitis ?,1.3844060999999783,1,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what is (are) wilms tumor ?,0.9686021000006804,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+what are the genetic changes related to microphthalmia with linear skin defects syndrome ?,0.9422605999998268,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
+is hereditary pancreatitis inherited ?,0.7138533999996071,5,,1.0,1.0,1,1.0,1.0,0.3333333333333333,1.0,1,1.0,1.0,0.2,1.0,1,1.0,1.0
