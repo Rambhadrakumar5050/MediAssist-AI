@@ -1,4 +1,4 @@
-"""Hosted inference for fixed educational questions only."""
+"""Hosted inference for educational research questions."""
 import requests
 
 class CloudGenerator:
