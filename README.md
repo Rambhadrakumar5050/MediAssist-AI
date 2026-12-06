@@ -1,5 +1,6 @@
 # MediAssist AI
 
+Deplyment Link = https://mediassist-ai-123.streamlit.app/
 Educational medical information retrieval research prototype using FAISS, NetworkX knowledge graphs and retrieval-augmented generation. Not a clinical tool.
 
 ## Architecture
